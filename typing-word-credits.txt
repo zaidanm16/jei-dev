@@ -1,0 +1,7 @@
+Typing word lists adapted from Monkeytype (GPL-3.0).
+https://github.com/monkeytypegame/monkeytype
+English: frontend/static/languages/english_1k.json
+Indonesian: first 1,000 unique words from frontend/static/languages/indonesian_1k.json
+License: licenses/monkeytype.txt
+
+Common-word mode uses the words arrays from Monkeytype's english.json and indonesian.json under the same GPL-3.0 license.
