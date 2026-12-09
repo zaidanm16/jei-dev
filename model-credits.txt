@@ -1,9 +1,5 @@
 Behind the systems · 3D asset credits
 
-Lanyard And Badge — Polyfork
-https://polyfork.dev/asset/lanyard-and-badge-941f5a
-The holder was adapted to a matte black portrait format and combined with a custom strap and card images.
-
 PS5 Controller — Taohid Animation
 https://sketchfab.com/3d-models/ps5-controller-b7bb9c5102a04cb0b1966c6d02bad7d6
 The DualSense Studio adaptation split the mesh into controls. This portfolio adds click interactions.
@@ -18,9 +14,9 @@ aula f75 Mechanical keyboard — keshavV20
 https://sketchfab.com/3d-models/aula-f75-mechanical-keyboard-5a8f600bae924cbbb2fe9af2b0b3c5ac
 Reoriented for the viewer with six rows of near-black to medium-gray keycaps, contrasting legends, a matte black case, and RGB backlighting.
 
-Computer mouse — zhe_kan
-https://sketchfab.com/3d-models/computer-mouse-6e7940d9e2144efeae3468a906f27e07
-Packed as a self-contained GLB with resized textures.
+Mac Mini M4 — B41dur
+https://sketchfab.com/3d-models/mac-mini-m4-0f077eb1cbb04a97a46ed5d7bdf78a51
+Decimated internal port sockets for web delivery, adjusted anodized aluminum finish, and added a front status LED.
 
 Model assets are licensed under Creative Commons Attribution 4.0 International.
 https://creativecommons.org/licenses/by/4.0/
