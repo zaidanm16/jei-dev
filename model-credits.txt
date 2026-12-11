@@ -15,3 +15,5 @@ Decimated internal port sockets for web delivery, adjusted anodized aluminum fin
 
 Model assets are licensed under Creative Commons Attribution 4.0 International.
 https://creativecommons.org/licenses/by/4.0/
+
+Monitor close-up: rendered directly from the existing desk Blender scene (Xiaomi G24i, lightbar, webcam, monitor arm, and cables); retains the scene's original asset provenance.
