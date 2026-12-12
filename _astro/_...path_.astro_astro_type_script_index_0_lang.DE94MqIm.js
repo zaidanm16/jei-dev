@@ -1,0 +1,1 @@
+import{i as e,n as t}from"./i18n.BrohXeWm.js";for(let n of document.querySelectorAll(`.languages a`))n.addEventListener(`click`,()=>{let r=e.find(e=>e===n.lang);r&&t(r)});
